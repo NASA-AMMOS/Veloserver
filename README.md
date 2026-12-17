@@ -107,7 +107,7 @@ Every HRRR run forecasts out to F18. The four runs each day at 00z, 06z, 12z, an
 
 - Global HRRR winds at midnight: http://localhost:8104/hrrr/gribjson/2025-01-01T00:00:00Z
 - HRRR winds over Southern California: http://localhost:8104/hrrr/winds/gribjson/2025-01-01T00:00:00Z/-118,34,-117,33
-- Global GFS winds: http://localhost:8104/gfs/gribjson/2025-01-01T00:00:00Z
+- Global GFS winds (replace YYYY-MM-DD with a date in the past 10 days as older data is not available): http://localhost:8104/gfs/gribjson/YYYY-MM-DDT00:00:00Z
 - ECMWF winds over a box (06:00 UTC): http://localhost:8104/ecmwf/gribjson/2025-01-01T06:00:00Z/-118,34,-117,33
 
 **HRRR forecast hours (`fxx`)**
